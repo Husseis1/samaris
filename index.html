@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ratavahti – tiedä, kuka seuraa satelliittiasi</title>
+<meta name="claude:search" content="Ratavahti on satelliittien valvontapalvelun etusivu. Palvelu lukee julkista ratadataa ja varoittaa, kun vieras satelliitti sovittaa ratansa toisen satelliitin kanssa. Sivulla on tuotteet, toimintaperiaate, kohderyhmät ja pilottitarjous, ja siitä pääsee kokeilemaan alustaa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/landing.css">
+</head>
+<body>
+<header class="nav"><div class="wrap">
+<a class="logo" href="index.html"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="13" cy="13" r="3.5" fill="currentColor"/><circle cx="21" cy="7" r="3" fill="#ff5a1f"/></svg>Ratavahti</a>
+<nav><a href="#tuotteet">Tuotteet</a><a href="#miten">Miten se toimii</a><a href="#kenelle">Kenelle</a><a href="#pilotti">Pilotti</a></nav>
+<a class="btn pri" href="app.html">Avaa alusta</a>
+</div></header>
+
+<section class="hero band"><div class="wrap hero-grid">
+<div>
+<a class="pill" href="#miksi"><i></i>Avaruudesta on tullut kilpailtu toimintaympäristö</a>
+<h1>Tiedä, kuka seuraa satelliittiasi.</h1>
+<p class="sub">Ratavahti lukee julkisen ratadatan joka päivä, tunnistaa ratamuutokset ja varoittaa, kun vieras satelliitti alkaa sovittaa ratansa sinun satelliittisi kanssa. Saat jokaisesta hälytyksestä myös perustelut.</p>
+<div class="cta"><a class="btn pri" href="app.html">Avaa alusta</a><a class="btn" href="#pilotti">Pyydä pilotti</a></div>
+</div>
+<figure class="orbit" aria-label="Kuva: vieras satelliitti seuraa suojattavaa satelliittia samalla radalla">
+<svg viewBox="0 0 520 440" id="hero">
+<defs><radialGradient id="earth" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="var(--soft)"/><stop offset="1" stop-color="var(--line)"/></radialGradient></defs>
+<g fill="none" stroke="var(--line)"><ellipse cx="260" cy="230" rx="236" ry="150" transform="rotate(-18 260 230)"/><ellipse cx="260" cy="230" rx="200" ry="200" stroke-dasharray="2 6"/><ellipse cx="260" cy="230" rx="236" ry="96" transform="rotate(32 260 230)" stroke-dasharray="1 5"/></g>
+<circle cx="260" cy="230" r="112" fill="url(#earth)"/>
+<path d="M200 170c30-20 70-14 92 6s10 48-22 52-58 22-84 6-14-46 14-64z" fill="var(--bg)" opacity=".7"/>
+<path id="o1" d="M24 230a236 150 0 1 0 472 0a236 150 0 1 0 -472 0" transform="rotate(-18 260 230)" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
+<g><circle r="9" fill="var(--ink)"/><rect x="-22" y="-3" width="12" height="6" fill="var(--ink)"/><rect x="10" y="-3" width="12" height="6" fill="var(--ink)"/><animateMotion dur="16s" repeatCount="indefinite" rotate="auto"><mpath href="#o1"/></animateMotion></g>
+<g><circle r="7" fill="#ff5a1f"/><circle r="16" fill="none" stroke="#ff5a1f" stroke-opacity=".45"/><animateMotion dur="16s" begin="-0.9s" repeatCount="indefinite" rotate="auto"><mpath href="#o1"/></animateMotion></g>
+</svg>
+<figcaption><b>VIERAS-A</b> sovitti ratansa ratamuutoksilla ja seuraa nyt satelliittia 45 km:n päässä. <span>Esimerkkiskenaario</span></figcaption>
+</figure>
+</div></section>
+
+<section class="band why" id="miksi"><div class="wrap two">
+<h2>Varjostus näkyy julkisessa ratadatassa viikkoja ennen kuin mitään tapahtuu.</h2>
+<div><p>Lokakuussa 2026 venäläinen sotilassatelliitti teki sarjan ratamuutoksia ja asettui suomalaisen tutkasatelliitin ratatasoon. Liike näkyi julkisesta ratadatasta, mutta sen huomaaminen vaati jonkun, joka katsoo oikeita lukuja joka päivä.</p><p>Ratavahti tekee sen automaattisesti. Se ei arvaa: jokaisessa hälytyksessä näkyvät ratamuutokset, ratatasojen ero, korkeusero ja etäisyys.</p><a class="link" href="https://satnews.com/2026/10/19/russian-military-satellite-shadows-finnish-iceye-radar-craft-amid-heightened-orbital-defense-concerns/">Lue tapauksesta (SatNews) →</a></div>
+</div></section>
+
+<section class="band" id="tuotteet"><div class="wrap">
+<h2 class="h2">Kolme työkalua, yksi ratadata</h2>
+<div class="cards">
+<a class="card" href="app.html#kartta"><span class="k">Vahti</span><h3>Päivittäinen seuranta</h3><p>Jokainen kohde suhteessa omiin satelliitteihisi: ratatasojen ero, korkeusero ja vuorokauden lähin etäisyys. Ratamuutokset tunnistetaan ennusteen ja uuden ratatiedon erosta.</p><svg viewBox="0 0 240 90" aria-hidden="true"><rect x="0" y="50" width="70" height="40" rx="6" fill="#ff5a1f" fill-opacity=".14"/><g fill="var(--mut)"><circle cx="190" cy="20" r="4"/><circle cx="150" cy="38" r="4"/><circle cx="210" cy="60" r="4"/><circle cx="120" cy="14" r="4"/></g><polyline points="200,22 160,40 110,58 60,72 40,76" fill="none" stroke="var(--ink)" stroke-width="1.5"/><circle cx="40" cy="76" r="7" fill="#ff5a1f"/></svg><span class="go">Avaa →</span></a>
+<a class="card" href="app.html#pari"><span class="k">Aikeet</span><h3>Varjostuksen tunnistus</h3><p>Pisteytys erottaa tahallisen lähestymisen satunnaisesta ohituksesta. Huomioon otetaan ratamuutokset, ratatasojen lähentyminen, sama rata ja pitkäkestoinen läheisyys.</p><svg viewBox="0 0 240 90" aria-hidden="true"><polyline points="0,20 40,22 60,34 90,46 120,60 150,72 240,74" fill="none" stroke="var(--ink)" stroke-width="1.8"/><g stroke="#ff5a1f" stroke-dasharray="3 3"><line x1="60" y1="0" x2="60" y2="90"/><line x1="90" y1="0" x2="90" y2="90"/><line x1="120" y1="0" x2="120" y2="90"/><line x1="150" y1="0" x2="150" y2="90"/></g></svg><span class="go">Avaa →</span></a>
+<a class="card" href="app.html#pari"><span class="k">Raportti</span><h3>Uhka-arvio yhdellä painalluksella</h3><p>Valmis teksti tilannekuvaan, viranomaisille tai vakuuttajalle: arvio, perustelut, nykytila ja havaitut ratamuutokset päivämäärineen.</p><svg viewBox="0 0 240 90" aria-hidden="true"><rect x="40" y="6" width="160" height="80" rx="8" fill="var(--bg)" stroke="var(--line)"/><g fill="var(--line)"><rect x="56" y="20" width="90" height="8" rx="3" fill="var(--ink)"/><rect x="56" y="38" width="128" height="6" rx="3"/><rect x="56" y="52" width="110" height="6" rx="3"/><rect x="56" y="66" width="120" height="6" rx="3"/></g><circle cx="186" cy="24" r="7" fill="#ff5a1f"/></svg><span class="go">Avaa →</span></a>
+</div>
+</div></section>
+
+<section class="band dark" id="miten"><div class="wrap">
+<h2 class="h2">Miten se toimii</h2>
+<ol class="steps">
+<li><b>01</b><h3>Ratadata</h3><p>Julkiset TLE-ratatiedot kaikista kohteista, päivittäin. Voit liittää myös oman datasi. Ensimmäinen versio ei tarvitse omia sensoreita.</p></li>
+<li><b>02</b><h3>Geometria ja ratamuutokset</h3><p>Jokainen kohde propagoidaan ja verrataan suojattaviin satelliitteihin. Ratamuutos havaitaan, kun uusi ratatieto poikkeaa ennusteesta.</p></li>
+<li><b>03</b><h3>Hälytys perusteluineen</h3><p>Pisteet ja selkokieliset perustelut: mitä kohde teki, milloin ja kuinka lähelle se tuli. Raportti kopioituu suoraan tilannekuvaan.</p></li>
+</ol>
+</div></section>
+
+<section class="band" id="kenelle"><div class="wrap">
+<h2 class="h2">Kenelle</h2>
+<div class="who">
+<div><h3>Satelliittioperaattorit</h3><p>Pienet ja keskisuuret konstellaatiot, joilla ei ole omaa avaruustilannekuvatiimiä. Saat tiedon ennen kuin asiakas tai media kysyy.</p></div>
+<div><h3>Puolustusvoimat ja viranomaiset</h3><p>Kansalliset satelliitit ja niiden ympäristö yhdessä näkymässä. Analyysi voidaan ajaa omassa ympäristössä, eikä data lähde ulos.</p></div>
+<div><h3>Vakuutusyhtiöt</h3><p>Dokumentoitu historia kohteista, jotka ovat ohjailleet vakuutetun satelliitin lähellä. Siitä on hyötyä riskiarviossa ja vahinkoselvityksessä.</p></div>
+</div>
+</div></section>
+
+<section class="band pilot" id="pilotti"><div class="wrap two">
+<div><h2 class="h2">Pilotti: 30 päivää, yksi konstellaatio</h2><p class="sub">Kerro, mitä satelliitteja haluat suojata. Ajamme Ratavahdin niiden ympärille 30 päivän ajan ja käymme tulokset läpi kanssasi.</p><div class="cta"><a class="btn pri" href="https://www.linkedin.com/in/shuceybhussein">Ota yhteyttä LinkedInissä</a><a class="btn" href="app.html">Kokeile demoa</a></div></div>
+<ul class="list"><li>Päivittäinen seuranta kaikille kohteille omien satelliittiesi ympärillä</li><li>Hälytykset ja uhka-arviot perusteluineen</li><li>Historia-ajo: mitä radoilla on tapahtunut viimeisen 90 päivän aikana</li><li>Loppuraportti ja suositukset jatkoseurantaan</li><li>Hinta sovitaan laajuuden mukaan</li></ul>
+</div></section>
+
+<footer class="foot"><div class="wrap"><span>© 2026 Ratavahti · prototyyppi</span><span>Esimerkkiskenaarion satelliitit, nimet ja tapahtumat ovat keksittyjä.</span><a href="app.html">Alusta</a></div></footer>
+<script>{try{if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.getElementById('hero').pauseAnimations()}catch(e){}}</script>
+</body>
+</html>
