@@ -37,7 +37,7 @@ if(md<50){s+=3;why.push(`lähin etäisyys ${md.toFixed(0)} km`)}else if(md<100){
 if(near>=5){s+=4;why.push(`pysynyt alle 100 km päässä ${near} vrk`)}
 if(planeApp&&frac>.3){const oth=A.pairs.filter(q=>q.o===pr.o&&q.p!==pr.p).map(q=>{const a=q.plane[d0];return a>0?(a-q.plane[d])/a:0});if(oth.every(f=>f<frac/2)){s+=1;why.push('lähentyminen kohdistuu juuri tähän satelliittiin')}}
 const lvl=s>=8?'korkea':s>=4?'keski':'matala';
-return{s,lvl,why,conv,nm,same,md,near}}
+return{s,lvl,why:why.map(w=>w.replace(/(\d)\.(\d)/g,'$1,$2')),conv,nm,same,md,near}}
 
 function alertsAt(A,d){const out=[];
 A.pairs.forEach(pr=>{const it=intent(A,pr,d);
