@@ -4,101 +4,129 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ratavahti – tiedä, kuka seuraa satelliittiasi</title>
-<meta name="claude:search" content="Ratavahti on satelliittien valvontapalvelun etusivu. Palvelu lukee julkista ratadataa ja varoittaa, kun vieras satelliitti sovittaa ratansa toisen satelliitin kanssa. Sivulla on tuotekortit, esittelykuva, tutkimus, pilottitarjous ja monivaiheinen yhteydenottolomake, ja siitä pääsee kokeilemaan alustaa.">
+<meta name="claude:search" content="Ratavahti on satelliittien valvontapalvelun etusivu tummalla, valokuvamaisella tyylillä. Hero näyttää yötaivaan ja maapallon reunan, tuoteriveillä on kallistettuja käyttöliittymäkuvia, tutkimuskorteissa palkkeja ja alareunassa iso logoteksti. Sivulta pääsee alustaan ja yhteydenottolomakkeeseen.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/landing.css">
 </head>
-<body>
-<header class="nav" id="nav"><div class="wrap">
-<a class="logo" href="index.html"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="13" cy="13" r="3.5" fill="currentColor"/><circle cx="21" cy="7" r="3" fill="#ff5a1f"/></svg>Ratavahti</a>
-<nav>
-<div class="dd"><button class="ddb" aria-expanded="false" aria-controls="ddm">Alusta <span aria-hidden="true">▾</span></button>
+<body class="lp">
+<header class="top" id="nav">
+<nav class="tl">
+<div class="dd"><button class="ddb" aria-expanded="false" aria-controls="ddm">Alusta <span aria-hidden="true">⌄</span></button>
 <div class="ddm" id="ddm">
 <a href="app.html#kartta"><b>Vahti</b><span>Päivittäinen seuranta kaikille kohteille</span></a>
 <a href="app.html#pari"><b>Aikeet</b><span>Varjostuksen tunnistus ja pisteytys</span></a>
 <a href="app.html#pari"><b>Raportti</b><span>Uhka-arvio yhdellä painalluksella</span></a>
 </div></div>
-<a href="#tutkimus">Tutkimus</a><a href="#kenelle">Kenelle</a><a href="#pilotti">Pilotti</a>
+<a href="#tutkimus">Tutkimus</a><a href="#kenelle">Kenelle</a><a href="app.html#data">Oma ratadata</a>
 </nav>
-<button class="btn pri" data-open>Ota yhteyttä</button>
-</div></header>
+<a class="wm" href="index.html">ratavahti</a>
+<button class="gt" data-open>Ota yhteyttä<span class="sq" aria-hidden="true">›</span></button>
+</header>
 
 <main>
 <section class="hero">
-<div class="hero-grid-bg" aria-hidden="true"></div><div class="glow g1" aria-hidden="true"></div><div class="glow g2" aria-hidden="true"></div><div class="fade" aria-hidden="true"></div>
-<div class="hero-in">
-<a class="pill" href="#esittely"><i></i>Avaruudesta on tullut kilpailtu toimintaympäristö</a>
-<h1>Tiedä, kuka seuraa satelliittiasi.</h1>
-<p class="sub">Ratavahti lukee julkisen ratadatan joka päivä, tunnistaa ratamuutokset ja varoittaa, kun vieras satelliitti alkaa sovittaa ratansa sinun satelliittisi kanssa.</p>
-<div class="cta"><a class="btn pri" href="app.html">Avaa alusta</a><button class="btn" data-open>Pyydä pilotti</button></div>
-<p class="micro">Julkinen ratadata · ei omia sensoreita · laskenta selaimessa</p>
-</div>
+<div class="sky" aria-hidden="true"></div>
+<div class="stars" aria-hidden="true"></div>
+<svg class="earth" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<radialGradient id="atm" cx="50%" cy="100%" r="75%"><stop offset=".84" stop-color="#ffb37a" stop-opacity="0"/><stop offset=".9" stop-color="#ff9a5c" stop-opacity=".28"/><stop offset=".935" stop-color="#9fb6d8" stop-opacity=".22"/><stop offset="1" stop-color="#9fb6d8" stop-opacity="0"/></radialGradient>
+<radialGradient id="land" cx="50%" cy="0%" r="90%"><stop offset="0" stop-color="#3a3433"/><stop offset=".25" stop-color="#211e1f"/><stop offset="1" stop-color="#141414"/></radialGradient>
+</defs>
+<ellipse cx="800" cy="1380" rx="1500" ry="1140" fill="url(#atm)"/>
+<ellipse cx="800" cy="1380" rx="1380" ry="1080" fill="url(#land)"/>
+<ellipse cx="800" cy="1380" rx="1380" ry="1080" fill="none" stroke="#ffd2a8" stroke-opacity=".35" stroke-width="1.5"/>
+<g fill="#ffcf8a"><circle cx="610" cy="520" r="1.4" opacity=".7"/><circle cx="640" cy="530" r="1" opacity=".6"/><circle cx="930" cy="512" r="1.6" opacity=".7"/><circle cx="960" cy="540" r="1.1" opacity=".5"/><circle cx="1120" cy="560" r="1.3" opacity=".6"/><circle cx="470" cy="566" r="1.2" opacity=".5"/><circle cx="800" cy="506" r="1.8" opacity=".8"/><circle cx="820" cy="520" r="1" opacity=".6"/></g>
+<g class="sats"><circle cx="1010" cy="170" r="2.4" fill="#fff"/><circle cx="986" cy="176" r="2.4" fill="#ff5a1f"/><path d="M200 260 Q800 20 1400 260" fill="none" stroke="#fff" stroke-opacity=".12" stroke-dasharray="2 6"/></g>
+</svg>
+<div class="grain" aria-hidden="true"></div>
+<h1>Tiedä, kuka seuraa<br>satelliittiasi</h1>
 </section>
 
-<section class="products"><div class="wrap">
-<h2 class="label">Ratavahti-alusta</h2>
-<p class="lab-sub">Kolme työkalua samalle ratadatalle. Jokainen avautuu suoraan alustaan.</p>
-<div class="pcards">
-<a class="pc" href="app.html#kartta"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></span><b>Vahti</b><span>Kaikki kohteet suhteessa omiin satelliitteihisi, päivittäin.</span></a>
-<a class="pc" href="app.html#pari"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 8-9"/><path d="M15 6h5v5"/></svg></span><b>Aikeet</b><span>Erottaa tahallisen lähestymisen satunnaisesta ohituksesta.</span></a>
-<a class="pc" href="app.html#pari"><span class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span><b>Raportti</b><span>Uhka-arvio perusteluineen tilannekuvaan.</span></a>
-</div>
-</div></section>
+<section class="intro">
+<h2>Ratavahti-alusta</h2>
+<p>Rakennamme avaruustilannekuvaa, joka kertoo, mitä kohteet tekevät ja mitä ne aikovat. Pohjana on julkinen ratadata, ratamuutosten tunnistus ja läpinäkyvä pisteytys.</p>
+</section>
 
-<section class="feature" id="esittely"><div class="wrap fgrid">
-<h2>Avaruustilannekuva, joka kertoo myös aikeet.</h2>
-<figure class="orbit" aria-label="Kuva: vieras satelliitti seuraa suojattavaa satelliittia samalla radalla">
-<svg viewBox="0 0 520 440" id="hero">
-<defs><radialGradient id="earth" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="var(--card)"/><stop offset="1" stop-color="var(--line)"/></radialGradient></defs>
-<g fill="none" stroke="var(--line)"><ellipse cx="260" cy="230" rx="200" ry="200" stroke-dasharray="2 6"/><ellipse cx="260" cy="230" rx="236" ry="96" transform="rotate(32 260 230)" stroke-dasharray="1 5"/></g>
-<circle cx="260" cy="230" r="112" fill="url(#earth)"/>
-<path id="o1" d="M24 230a236 150 0 1 0 472 0a236 150 0 1 0 -472 0" transform="rotate(-18 260 230)" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-opacity=".7"/>
-<g><circle r="9" fill="var(--ink)"/><rect x="-22" y="-3" width="12" height="6" fill="var(--ink)"/><rect x="10" y="-3" width="12" height="6" fill="var(--ink)"/><animateMotion dur="16s" repeatCount="indefinite" rotate="auto"><mpath href="#o1"/></animateMotion></g>
-<g><circle r="7" fill="#ff5a1f"/><circle r="16" fill="none" stroke="#ff5a1f" stroke-opacity=".45"/><animateMotion dur="16s" begin="-0.9s" repeatCount="indefinite" rotate="auto"><mpath href="#o1"/></animateMotion></g>
-</svg>
-<figcaption><b>VIERAS-A</b> sovitti ratansa ratamuutoksilla ja seuraa nyt satelliittia 45 km:n päässä. <span>Esimerkkiskenaario, keksityt satelliitit</span></figcaption>
-</figure>
-</div></section>
+<section class="rows">
+<article class="row">
+<div class="txt"><a href="app.html#kartta"><h3>Vahti <span>›</span></h3></a><p>Jokainen kohde suhteessa omiin satelliitteihisi päivittäin: ratatasojen ero, korkeusero ja vuorokauden lähin etäisyys.</p></div>
+<div class="iso" aria-hidden="true"><div class="stage">
+<div class="pn back"><div class="ph"><b>Hälytykset</b><span>1.12.2026</span></div>
+<div class="li hot"><i></i><span>VIERAS-A → PI-2</span><em>varjostaa</em><b>10</b></div>
+<div class="li"><i></i><span>LINK-2 ohitus</span><em>3,8 km</em><b>2</b></div>
+<div class="li"><i></i><span>VIERAS-B</span><em>ohjailee</em><b>1</b></div></div>
+<div class="pn front"><div class="ph"><b>Lähestymiskartta</b><span>PI-2</span></div>
+<svg viewBox="0 0 300 130"><rect x="10" y="78" width="60" height="44" rx="4" fill="#ff5a1f" fill-opacity=".15"/><g fill="#8a8a8a"><circle cx="240" cy="30" r="3.5"/><circle cx="200" cy="52" r="3.5"/><circle cx="262" cy="70" r="3.5"/><circle cx="170" cy="24" r="3.5"/><circle cx="228" cy="96" r="3.5"/></g><polyline points="190,36 150,54 110,74 70,96 30,110" fill="none" stroke="#e5e5e5" stroke-width="1.4"/><g fill="#0f0f10" stroke="#e5e5e5"><rect x="146" y="50" width="7" height="7" transform="rotate(45 149.5 53.5)"/><rect x="106" y="70" width="7" height="7" transform="rotate(45 109.5 73.5)"/></g><circle cx="30" cy="110" r="7" fill="#ff5a1f"/></svg></div>
+</div></div>
+</article>
+<article class="row flip">
+<div class="txt"><a href="app.html#pari"><h3>Aikeet <span>›</span></h3></a><p>Pisteytys erottaa tahallisen lähestymisen satunnaisesta ohituksesta. Jokaisella pisteellä on perustelu.</p></div>
+<div class="iso" aria-hidden="true"><div class="stage">
+<div class="pn back"><div class="ph"><b>Aikajana</b><span>VIERAS-A → PI-2</span></div>
+<svg viewBox="0 0 300 110"><g stroke="#ff5a1f" stroke-opacity=".6" stroke-dasharray="3 3"><line x1="80" y1="6" x2="80" y2="104"/><line x1="110" y1="6" x2="110" y2="104"/><line x1="140" y1="6" x2="140" y2="104"/><line x1="170" y1="6" x2="170" y2="104"/><line x1="200" y1="6" x2="200" y2="104"/></g><polyline points="10,16 80,16 80,30 110,30 110,46 140,46 140,62 170,62 170,78 200,78 200,96 290,96" fill="none" stroke="#e5e5e5" stroke-width="1.6"/></svg></div>
+<div class="pn front"><div class="ph"><b>Aiepisteet</b><span>korkea riski</span></div>
+<div class="big">14<small>/ 18</small></div>
+<div class="bul"><i></i>samassa ratatasossa (0,01°)</div><div class="bul"><i></i>6 ratamuutosta 14 vrk:ssa</div><div class="bul"><i></i>lähin etäisyys 45 km</div></div>
+</div></div>
+</article>
+<article class="row">
+<div class="txt"><a href="app.html#pari"><h3>Raportti <span>›</span></h3></a><p>Uhka-arvio perusteluineen yhdellä painalluksella: tilannekuvaan, viranomaisille tai vakuuttajalle.</p></div>
+<div class="iso" aria-hidden="true"><div class="stage">
+<div class="pn back"><div class="ph"><b>Kohteet</b><span>14</span></div>
+<div class="li"><i></i><span>VIERAS-A</span><em>0,01°</em><b>45 km</b></div><div class="li"><i></i><span>ROMU-1</span><em>24,3°</em><b>5 900 km</b></div><div class="li"><i></i><span>VIERAS-B</span><em>37,9°</em><b>8 300 km</b></div></div>
+<div class="pn front"><div class="ph"><b>Uhka-arvio</b><span class="badge">KORKEA</span></div>
+<div class="ln w9"></div><div class="ln w7"></div><div class="ln w8"></div><div class="ln w5"></div><div class="ln w7"></div></div>
+</div></div>
+</article>
+</section>
 
-<section class="research" id="tutkimus"><div class="wrap">
+<section class="statement"><div class="grain" aria-hidden="true"></div><h2>Avaruustilannekuva, joka kertoo<br>myös aikeet</h2></section>
+
+<section class="research" id="tutkimus">
 <h2>Tutkimus</h2>
-<p class="lab-sub">Menetelmät ovat avoimia. Jokainen pisteytyksen sääntö on luettavissa ja tarkistettavissa.</p>
-<div class="rcards">
-<article class="rc"><span class="k">Menetelmä</span><h3>Ratamuutosten tunnistus TLE-historiasta</h3><p>Edellinen ratatieto propagoidaan uuden hetkeen. Kun ero on yli 8 km, korkeus muuttuu yli 1 km tai ratataso kääntyy yli 0,02°, kyseessä on ratamuutos.</p><a href="app.html#pari">Katso aikajanalta →</a></article>
-<article class="rc"><span class="k">Pisteytys</span><h3>Aiepisteet: lähestyminen vai sattuma?</h3><p>Ratatasojen kavennus ratamuutoksilla, sama rata, pitkäkestoinen läheisyys ja kohdistuminen yhteen satelliittiin. Vähintään 8 pistettä tarkoittaa korkeaa riskiä.</p><a href="app.html#pari">Katso uhka-arvio →</a></article>
-<article class="rc"><span class="k">Tapaus</span><h3>Lokakuu 2026: sotilassatelliitti suomalaisen tutkasatelliitin ratatasossa</h3><p>Ratamuutosten sarja näkyi julkisesta ratadatasta viikkoja etukäteen. Juuri tällaisen kuvion Ratavahti on rakennettu tunnistamaan.</p><a href="https://satnews.com/2026/10/19/russian-military-satellite-shadows-finnish-iceye-radar-craft-amid-heightened-orbital-defense-concerns/">Lue tapauksesta →</a></article>
+<p class="sub">Menetelmät ovat avoimia. Luvut ovat esimerkkiskenaariosta, jossa satelliitit ovat keksittyjä.</p>
+<div class="cards">
+<article class="rc"><h3>Ratamuutosten tunnistus</h3><p>Ratamuutos havaitaan, kun uusi ratatieto poikkeaa edellisen ennusteesta yli 8 km.</p><span class="lab">Havaitut ratamuutokset, 61 vrk</span>
+<div class="sc"><i class="o"></i><span>VIERAS-A</span><b>11</b><u><s style="width:100%"></s></u></div>
+<div class="sc"><i></i><span>VIERAS-B</span><b>3</b><u><s style="width:27%"></s></u></div>
+<div class="sc"><i></i><span>LINK-1</span><b>0</b><u><s style="width:1%"></s></u></div>
+<a class="vm" href="app.html#kohteet">Näytä lisää</a></article>
+<article class="rc"><h3>Ratatasojen lähentyminen</h3><p>Kulma kohteen ja suojattavan satelliitin ratatasojen välillä. Mitä pienempi, sitä lähempänä samaa rataa.</p><span class="lab">Tasoero satelliittiin PI-2</span>
+<div class="sc"><i class="o"></i><span>VIERAS-A</span><b>0,01°</b><u><s style="width:99%"></s></u></div>
+<div class="sc"><i></i><span>ROMU-1</span><b>24,3°</b><u><s style="width:60%"></s></u></div>
+<div class="sc"><i></i><span>VIERAS-B</span><b>37,9°</b><u><s style="width:42%"></s></u></div>
+<a class="vm" href="app.html#kartta">Näytä lisää</a></article>
+<article class="rc"><h3>Pitkäkestoinen läheisyys</h3><p>Vuorokauden lähin etäisyys. Varjostaja pysyy lähellä päivästä toiseen, satunnainen ohittaja ei.</p><span class="lab">Lähin etäisyys satelliittiin PI-2</span>
+<div class="sc"><i class="o"></i><span>VIERAS-A</span><b>45 km</b><u><s style="width:98%"></s></u></div>
+<div class="sc"><i></i><span>LINK-4</span><b>3 000 km</b><u><s style="width:30%"></s></u></div>
+<div class="sc"><i></i><span>LINK-2</span><b>3 100 km</b><u><s style="width:28%"></s></u></div>
+<a class="vm" href="app.html#pari">Näytä lisää</a></article>
 </div>
-<a class="all" href="app.html">Avaa alusta ja kokeile omalla datalla →</a>
-</div></section>
+<a class="gt light" href="app.html">Avaa alusta<span class="sq" aria-hidden="true">›</span></a>
+</section>
 
-<section class="who-sec" id="kenelle"><div class="wrap">
-<div class="who-grid">
-<div class="who-head"><h2>Kenelle</h2></div>
+<section class="who" id="kenelle">
 <div><h3>Satelliittioperaattorit</h3><p>Pienet ja keskisuuret konstellaatiot, joilla ei ole omaa avaruustilannekuvatiimiä.</p></div>
 <div><h3>Puolustusvoimat ja viranomaiset</h3><p>Kansalliset satelliitit ja niiden ympäristö yhdessä näkymässä. Analyysi voidaan ajaa omassa ympäristössä.</p></div>
 <div><h3>Vakuutusyhtiöt</h3><p>Dokumentoitu historia kohteista, jotka ovat ohjailleet vakuutetun satelliitin lähellä.</p></div>
 <div><h3>Pilotti</h3><p>30 päivää, yksi konstellaatio: seuranta, hälytykset, 90 päivän historia-ajo ja loppuraportti.</p></div>
-</div>
-</div></section>
+</section>
 
-<section class="closing" id="pilotti"><div class="wrap">
-<h2>Avaruus tarvitsee valvojia enemmän kuin koskaan.</h2>
-<div class="cta"><button class="btn pri" data-open>Pyydä pilotti</button><a class="btn" href="app.html">Kokeile demoa</a></div>
-</div></section>
+<section class="spot"><h2>Avaruus tarvitsee valvojia<br>enemmän kuin koskaan</h2><button class="gt light" data-open>Pyydä pilotti<span class="sq" aria-hidden="true">›</span></button></section>
 </main>
 
-<footer class="bigfoot"><div class="wrap">
-<div class="fcols">
-<div class="fbrand"><a class="logo" href="index.html"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="13" cy="13" r="3.5" fill="currentColor"/><circle cx="21" cy="7" r="3" fill="#ff5a1f"/></svg>Ratavahti</a><div class="soc"><a href="https://www.linkedin.com/in/shuceybhussein" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4 9h3v11H4zM5.5 4a1.8 1.8 0 110 3.6 1.8 1.8 0 010-3.6zM10 9h3v1.6c.5-.9 1.7-1.8 3.4-1.8 3.4 0 3.6 2.2 3.6 5V20h-3v-5.3c0-1.3 0-2.9-1.8-2.9s-2.2 1.4-2.2 2.8V20h-3z"/></svg></a><a href="https://github.com/Husseis1" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 015 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0012 2z"/></svg></a></div></div>
-<div><h4>Alusta</h4><a href="app.html#kartta">Vahti</a><a href="app.html#pari">Aikeet</a><a href="app.html#pari">Raportti</a><a href="app.html#data">Oma data</a></div>
-<div><h4>Asiakkaille</h4><a href="#kenelle">Operaattorit</a><a href="#kenelle">Viranomaiset</a><a href="#kenelle">Vakuutusyhtiöt</a><a href="#pilotti">Pilotti</a></div>
-<div><h4>Tutkimus</h4><a href="#tutkimus">Menetelmät</a><a href="#tutkimus">Pisteytys</a><a href="app.html#data">TLE-tuonti</a></div>
-<div><h4>Yhteys</h4><a href="https://www.linkedin.com/in/shuceybhussein">LinkedIn</a><button class="flink" data-open>Ota yhteyttä</button></div>
+<footer class="foot2">
+<div class="fc">
+<div class="fb"><a class="wm" href="index.html">ratavahti</a><div class="soc"><a href="https://www.linkedin.com/in/shuceybhussein" aria-label="LinkedIn">in</a><a href="https://github.com/Husseis1" aria-label="GitHub">gh</a></div></div>
+<div><h4>Alusta</h4><a href="app.html#kartta">Vahti</a><a href="app.html#pari">Aikeet</a><a href="app.html#pari">Raportti</a><h4 class="mt">Data</h4><a href="app.html#data">Oma ratadata</a><a href="app.html#kohteet">Kohteet</a></div>
+<div><h4>Asiakkaille</h4><a href="#kenelle">Operaattorit</a><a href="#kenelle">Viranomaiset</a><a href="#kenelle">Vakuutusyhtiöt</a><h4 class="mt">Pilotti</h4><button class="fl" data-open>Pyydä pilotti</button></div>
+<div><h4>Tutkimus</h4><a href="#tutkimus">Menetelmät</a><a href="#tutkimus">Pisteytys</a><h4 class="mt">Yhteys</h4><a href="https://www.linkedin.com/in/shuceybhussein">LinkedIn</a><button class="fl" data-open>Ota yhteyttä</button></div>
 </div>
 <div class="fbar"><span>© 2026 Ratavahti · prototyyppi</span><span>Esimerkkiskenaarion satelliitit, nimet ja tapahtumat ovat keksittyjä.</span></div>
-</div></footer>
+<div class="giant" aria-hidden="true">ratavahti</div>
+</footer>
 
 <div class="modal" id="modal" hidden><div class="mbox" role="dialog" aria-modal="true" aria-labelledby="mt">
 <button class="mx" id="mclose" aria-label="Sulje">×</button>
@@ -115,9 +143,9 @@
 <div class="radios">
 <label><input type="radio" name="lahde" value="LinkedIn">LinkedIn</label><label><input type="radio" name="lahde" value="Tapahtuma">Tapahtuma</label><label><input type="radio" name="lahde" value="Suositus">Suositus</label><label><input type="radio" name="lahde" value="Muu">Muu</label>
 </div></fieldset>
-<div class="mdone" hidden><h3>Viesti on valmis</h3><p>Prototyypissä lomake ei lähetä mitään. Kopioi viesti ja lähetä se LinkedInissä.</p><pre id="mmsg"></pre><div class="cta left"><button type="button" class="btn pri" id="mcopy">Kopioi viesti</button><a class="btn" href="https://www.linkedin.com/in/shuceybhussein">Avaa LinkedIn</a></div><p class="small" id="mcm"></p></div>
+<div class="mdone" hidden><h3>Viesti on valmis</h3><p>Prototyypissä lomake ei lähetä mitään. Kopioi viesti ja lähetä se LinkedInissä.</p><pre id="mmsg"></pre><div class="mrow"><button type="button" class="gt light" id="mcopy">Kopioi viesti</button><a class="gt" href="https://www.linkedin.com/in/shuceybhussein">Avaa LinkedIn</a></div><p class="small" id="mcm"></p></div>
 <p class="merr" id="merr" aria-live="polite"></p>
-<div class="mnav"><button type="button" class="btn" id="mback">Takaisin</button><button type="submit" class="btn pri" id="mnext">Seuraava</button></div>
+<div class="mnav"><button type="button" class="gt" id="mback">Takaisin</button><button type="submit" class="gt light" id="mnext">Seuraava</button></div>
 </form>
 </div></div>
 

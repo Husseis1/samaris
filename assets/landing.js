@@ -1,6 +1,6 @@
 {
 const nav=document.getElementById('nav'),solid=()=>nav.classList.toggle('solid',scrollY>20);addEventListener('scroll',solid,{passive:true});solid();
-try{if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.getElementById('hero').pauseAnimations()}catch(e){}
+
 
 const dd=document.querySelector('.dd'),ddb=dd.querySelector('.ddb');
 const setDD=o=>{dd.classList.toggle('open',o);ddb.setAttribute('aria-expanded',o)};
