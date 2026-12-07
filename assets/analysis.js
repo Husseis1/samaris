@@ -29,20 +29,20 @@ const planeMan=mk.some(k=>pr.o.man[k].pl>.05),altMan=mk.some(k=>Math.abs(pr.o.ma
 const conv=pr.plane[d0]-pr.plane[d],frac=pr.plane[d0]>0?conv/pr.plane[d0]:0,dAc=Math.abs(pr.dA[d0])-Math.abs(pr.dA[d]);
 const same=pr.plane[d]<.5&&Math.abs(pr.dA[d])<20,md=pr.minD[d],near=pr.minD.slice(d0,d+1).filter(x=>x<100).length,why=[];let s=0;
 const planeApp=planeMan&&conv>.5,altApp=altMan&&dAc>10;
-if(planeApp){s+=frac>.3?3:1;why.push(`ratamuutoksilla kavensi ratatasojen eroa ${conv.toFixed(1)}° (${Math.round(frac*100)} %) ${span} vrk:ssa`)}
-if(altApp){s+=1;why.push(`laski korkeuseroa ${dAc.toFixed(0)} km`)}
-if(nm){s+=(planeApp&&frac>.3)||same?Math.min(nm,4):1;why.push(`${nm} ratamuutosta ${span} vrk:ssa`)}
-if(same){s+=3;why.push(`samassa ratatasossa (${pr.plane[d].toFixed(2)}°) ja lähes samalla korkeudella (${pr.dA[d].toFixed(1)} km)`)}
-if(md<50){s+=3;why.push(`lähin etäisyys ${md.toFixed(0)} km`)}else if(md<100){s+=2;why.push(`lähin etäisyys ${md.toFixed(0)} km`)}
-if(near>=5){s+=4;why.push(`pysynyt alle 100 km päässä ${near} vrk`)}
-if(planeApp&&frac>.3){const oth=A.pairs.filter(q=>q.o===pr.o&&q.p!==pr.p).map(q=>{const a=q.plane[d0];return a>0?(a-q.plane[d])/a:0});if(oth.every(f=>f<frac/2)){s+=1;why.push('lähentyminen kohdistuu juuri tähän satelliittiin')}}
+if(planeApp){s+=frac>.3?3:1;why.push(`closed the orbital plane gap by ${conv.toFixed(1)}° (${Math.round(frac*100)}%) with manoeuvres in ${span} days`)}
+if(altApp){s+=1;why.push(`reduced the altitude difference by ${dAc.toFixed(0)} km`)}
+if(nm){s+=(planeApp&&frac>.3)||same?Math.min(nm,4):1;why.push(`${nm} manoeuvre${nm>1?'s':''} in ${span} days`)}
+if(same){s+=3;why.push(`in the same orbital plane (${pr.plane[d].toFixed(2)}°) at nearly the same altitude (${pr.dA[d].toFixed(1)} km)`)}
+if(md<50){s+=3;why.push(`closest approach ${md.toFixed(0)} km`)}else if(md<100){s+=2;why.push(`closest approach ${md.toFixed(0)} km`)}
+if(near>=5){s+=4;why.push(`stayed within 100 km for ${near} days`)}
+if(planeApp&&frac>.3){const oth=A.pairs.filter(q=>q.o===pr.o&&q.p!==pr.p).map(q=>{const a=q.plane[d0];return a>0?(a-q.plane[d])/a:0});if(oth.every(f=>f<frac/2)){s+=1;why.push('the approach targets this satellite specifically')}}
 const lvl=s>=8?'korkea':s>=4?'keski':'matala';
-return{s,lvl,why:why.map(w=>w.replace(/(\d)\.(\d)/g,'$1,$2')),conv,nm,same,md,near}}
+return{s,lvl,why,conv,nm,same,md,near}}
 
 function alertsAt(A,d){const out=[];
 A.pairs.forEach(pr=>{const it=intent(A,pr,d);
-if(it.lvl!=='matala'){out.push({kind:'aie',pr,it,score:it.s,day:d,title:it.lvl==='korkea'?`${pr.o.name} varjostaa satelliittia ${pr.p.name}`:`${pr.o.name} lähestyy satelliittia ${pr.p.name}`,detail:it.why.join('; ')+'.'});return}
-for(let k=d;k>=Math.max(0,d-2);k--)if(pr.minD[k]<10&&!Object.keys(pr.o.man).some(m=>m>k-7&&m<=k)){out.push({kind:'ohitus',pr,it,score:2,day:k,title:`Lähiohitus: ${pr.o.name} ja ${pr.p.name}, ${pr.minD[k].toFixed(1)} km`,detail:'Kohde ohitti satelliitin tekemättä ratamuutoksia, joten kyse on todennäköisesti satunnaisesta kohtaamisesta. Tarkista törmäysriski.'});break}});
+if(it.lvl!=='matala'){out.push({kind:'aie',pr,it,score:it.s,day:d,title:it.lvl==='korkea'?`${pr.o.name} is shadowing ${pr.p.name}`:`${pr.o.name} is approaching ${pr.p.name}`,detail:it.why.join('; ')+'.'});return}
+for(let k=d;k>=Math.max(0,d-2);k--)if(pr.minD[k]<10&&!Object.keys(pr.o.man).some(m=>m>k-7&&m<=k)){out.push({kind:'ohitus',pr,it,score:2,day:k,title:`Close pass: ${pr.o.name} and ${pr.p.name}, ${pr.minD[k].toFixed(1)} km`,detail:'The object passed without manoeuvring, so this is most likely a chance encounter. Check the collision risk.'});break}});
 return out.sort((a,b)=>b.score-a.score)}
 
 if(typeof module!=='undefined')module.exports={analyse:analyseAll,analyseAsync,intent,alertsAt,minDistDay};

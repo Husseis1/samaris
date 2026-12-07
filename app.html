@@ -1,80 +1,80 @@
 <!DOCTYPE html>
-<html lang="fi" class="dark">
+<html lang="en" class="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ratavahti – alusta</title>
-<meta name="claude:search" content="Ratavahti-alusta valvoo satelliitteja kiertoradalla. Se lukee ratadatan (TLE), tunnistaa ratamuutokset ja pisteyttää, onko vieras satelliitti sovittamassa ratansa suojattavan satelliitin kanssa. Näkymässä on lähestymiskartta, aikajana, hälytykset, uhka-arvioraportti ja oman TLE-datan syöttö.">
+<title>Samaris – platform</title>
+<meta name="claude:search" content="The Samaris platform watches satellites in orbit. It reads TLE orbital data, detects manoeuvres and scores whether a foreign satellite is matching its orbit to a protected satellite. The view has an approach map, a timeline, alerts, a threat assessment report and TLE data import.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Outfit:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/app.css">
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <header class="nav"><div class="wrap">
-<a class="logo" href="index.html"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="13" cy="13" r="3.5" fill="currentColor"/><circle cx="21" cy="7" r="3" fill="#ff5a1f"/></svg>Ratavahti</a>
-<nav><a href="#kartta">Kartta</a><a href="#pari">Uhka-arvio</a><a href="#kohteet">Kohteet</a><a href="#data">Oma data</a></nav>
-<a class="btn pri" href="index.html#pilotti">Pyydä pilotti</a>
+<a class="logo wm2" href="index.html" aria-label="Samaris">samaris<span>.</span></a>
+<nav><a href="#kartta">Map</a><a href="#pari">Assessment</a><a href="#kohteet">Objects</a><a href="#data">Your data</a></nav>
+<a class="btn pri" href="index.html#pilotti">Request a pilot</a>
 </div></header>
 
 <section class="band head"><div class="wrap">
-<div class="eyebrow"><i></i><span id="scope">Esimerkkiskenaario, keksityt satelliitit</span></div>
-<h1 id="finding">Lasketaan ratoja…</h1>
+<div class="eyebrow"><i></i><span id="scope">Example scenario, fictional satellites</span></div>
+<h1 id="finding">Propagating orbits…</h1>
 <div class="kpis" id="kpis"></div>
 <div class="prog" id="prog" aria-hidden="true"><i></i></div>
 </div></section>
 
 <div class="bar"><div class="wrap">
-<div class="chips" id="chips" role="group" aria-label="Suojattava satelliitti"></div>
-<button id="play" class="pri" aria-label="Toista aikajana">▶ Toista</button>
-<input type="range" id="day" min="0" max="60" step="1" value="60" aria-label="Päivä">
+<div class="chips" id="chips" role="group" aria-label="Protected satellite"></div>
+<button id="play" class="pri" aria-label="Play timeline">▶ Play</button>
+<input type="range" id="day" min="0" max="60" step="1" value="60" aria-label="Day">
 <span id="dlab"></span>
 </div></div>
 
 <main>
 <section class="band" id="kartta"><div class="wrap grid">
 <div class="panel">
-<header><h2>Lähestymiskartta</h2><p id="mapcap">Jokainen piste on kohde. Mitä lähempänä vasenta alakulmaa, sitä lähempänä se on suojattavan satelliitin rataa.</p></header>
-<div class="fig" id="mapfig"><svg id="map" role="img" aria-label="Kohteiden ratatasoero ja korkeusero suhteessa suojattavaan satelliittiin"></svg></div>
-<div class="legend"><span><i style="background:var(--hot)"></i>Korkea riski</span><span><i style="background:var(--warn)"></i>Seurattava</span><span><i style="background:var(--mut)"></i>Muu kohde</span><span><i style="background:none;border:2px solid var(--ink)"></i>Valitun kohteen reitti, ◆ ratamuutos</span></div>
+<header><h2>Approach map</h2><p id="mapcap">Each dot is an object. The closer it is to the bottom-left corner, the closer it is to the protected satellite's orbit.</p></header>
+<div class="fig" id="mapfig"><svg id="map" role="img" aria-label="Plane and altitude difference of objects relative to the protected satellite"></svg></div>
+<div class="legend"><span><i style="background:var(--hot)"></i>High risk</span><span><i style="background:var(--warn)"></i>Watch</span><span><i style="background:var(--mut)"></i>Other object</span><span><i style="background:none;border:2px solid var(--ink)"></i>Selected object's path, ◆ manoeuvre</span></div>
 </div>
-<aside class="side"><h2>Hälytykset</h2><div class="alerts" id="alerts"></div></aside>
+<aside class="side"><h2>Alerts</h2><div class="alerts" id="alerts"></div></aside>
 </div></section>
 
 <section class="band sec" id="pari"><div class="wrap">
-<div class="row" style="justify-content:space-between;align-items:center"><h2 id="ptitle">Uhka-arvio</h2><label>Kohde<select id="obj"></select></label></div>
+<div class="row" style="justify-content:space-between;align-items:center"><h2 id="ptitle">Threat assessment</h2><label>Object<select id="obj"></select></label></div>
 <div class="grid">
-<div class="panel"><header><h2>Aikajana</h2><p>Ratatasojen ero, korkeusero ja vuorokauden lähin etäisyys. Pystyviivat ovat havaittuja ratamuutoksia.</p></header><div class="fig" id="tlfig"><svg id="tl" role="img" aria-label="Aikajana valitusta kohdeparista"></svg></div></div>
+<div class="panel"><header><h2>Timeline</h2><p>Plane difference, altitude difference and closest approach per day. Vertical lines are detected manoeuvres.</p></header><div class="fig" id="tlfig"><svg id="tl" role="img" aria-label="Timeline of the selected pair"></svg></div></div>
 <div>
 <div class="score" id="score"></div>
 <ul class="why" id="why"></ul>
-<div class="row"><button class="pri" id="copy" type="button">Kopioi uhka-arvio</button><span class="small" id="cmsg"></span></div>
-<details><summary>Uhka-arvio tekstinä</summary><pre id="report"></pre></details>
+<div class="row"><button class="pri" id="copy" type="button">Copy assessment</button><span class="small" id="cmsg"></span></div>
+<details><summary>Threat assessment as text</summary><pre id="report"></pre></details>
 </div>
 </div>
 </div></section>
 
 <section class="band sec" id="kohteet"><div class="wrap">
-<h2>Kohteet</h2>
-<p class="lead">Kaikki seurattavat kohteet suhteessa valittuun satelliittiin valittuna päivänä. Valitse rivi nähdäksesi uhka-arvion.</p>
+<h2>Objects</h2>
+<p class="lead">All tracked objects relative to the selected satellite on the selected day. Choose a row to see its assessment.</p>
 <div class="scroll"><table class="stack" id="objs"></table></div>
 </div></section>
 
 <section class="band sec" id="data"><div class="wrap">
-<h2>Oma ratadata</h2>
-<p class="lead">Liitä TLE-muotoista dataa, esimerkiksi CelesTrakin tai Space-Trackin historiadataa. Useampi TLE samalle kohteelle eri päiviltä antaa aikasarjan. Merkitse suojattavat ja tunnetusti vieraat kohteet NORAD-numeroilla.</p>
-<textarea id="tle" rows="9" spellcheck="false" aria-label="TLE-data"></textarea>
+<h2>Your orbital data</h2>
+<p class="lead">Paste TLE data, for example history from CelesTrak or Space-Track. Several TLEs for the same object on different days form a time series. Mark protected and known foreign objects by NORAD ID.</p>
+<textarea id="tle" rows="9" spellcheck="false" aria-label="TLE data"></textarea>
 <div class="row" style="margin-top:12px">
-<label>Suojattavat NORAD-numerot<input type="text" id="pid" placeholder="99101, 99102" size="22"></label>
-<label>Vieraat NORAD-numerot<input type="text" id="fid" placeholder="99777" size="16"></label>
-<button class="pri" id="run" type="button">Analysoi</button><button id="reset" type="button">Palauta esimerkki</button>
+<label>Protected NORAD IDs<input type="text" id="pid" placeholder="99101, 99102" size="22"></label>
+<label>Foreign NORAD IDs<input type="text" id="fid" placeholder="99777" size="16"></label>
+<button class="pri" id="run" type="button">Analyse</button><button id="reset" type="button">Restore example</button>
 </div>
-<p class="small" id="imsg">Laskenta tapahtuu selaimessa. Data ei lähde minnekään. Propagointi on yksinkertaistettu J2-malli, joka riittää ratatasojen ja korkeuksien seurantaan mutta ei tarkkaan törmäyslaskentaan.</p>
+<p class="small" id="imsg">Everything runs in your browser and no data leaves it. Propagation uses a simplified J2 model, which is enough to track planes and altitudes but not for precise collision analysis.</p>
 </div></section>
 </main>
 
-<footer class="foot"><div class="wrap"><span>Ratavahti · prototyyppi</span><span>Esimerkkiskenaarion satelliitit, nimet ja tapahtumat ovat keksittyjä.</span></div></footer>
+<footer class="foot"><div class="wrap"><span>Samaris · prototype</span><span>Satellites, names and events in the example scenario are fictional.</span></div></footer>
 
 <script src="assets/orbit.js"></script>
 <script src="assets/sample.js"></script>

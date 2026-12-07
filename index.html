@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="fi" class="dark">
+<html lang="en" class="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ratavahti – tiedä, kuka seuraa satelliittiasi</title>
-<meta name="claude:search" content="Ratavahti on satelliittien valvontapalvelun etusivu tummalla, valokuvamaisella tyylillä. Hero näyttää yötaivaan ja maapallon reunan, tuoteriveillä on kallistettuja käyttöliittymäkuvia, tutkimuskorteissa palkkeja ja alareunassa iso logoteksti. Sivulta pääsee alustaan ja yhteydenottolomakkeeseen.">
+<title>Samaris – know who is following your satellite</title>
+<meta name="claude:search" content="Samaris is the landing page of a satellite watch service in a dark, photographic style. The hero shows a night sky over the edge of the Earth, an animation shows a foreign satellite matching its orbit to another, research cards have score bars and a large wordmark closes the page. It links to the platform and a contact form.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
@@ -13,22 +13,23 @@
 <body class="lp">
 <header class="top" id="nav">
 <nav class="tl">
-<div class="dd"><button class="ddb" aria-expanded="false" aria-controls="ddm">Alusta <span aria-hidden="true">⌄</span></button>
+<div class="dd"><button class="ddb" aria-expanded="false" aria-controls="ddm">Platform <span aria-hidden="true">⌄</span></button>
 <div class="ddm" id="ddm">
-<a href="app.html#kartta"><b>Vahti</b><span>Päivittäinen seuranta kaikille kohteille</span></a>
-<a href="app.html#pari"><b>Aikeet</b><span>Varjostuksen tunnistus ja pisteytys</span></a>
-<a href="app.html#pari"><b>Raportti</b><span>Uhka-arvio yhdellä painalluksella</span></a>
+<a href="app.html#kartta"><b>Watch</b><span>Daily tracking of every object</span></a>
+<a href="app.html#pari"><b>Intent</b><span>Shadowing detection and scoring</span></a>
+<a href="app.html#pari"><b>Report</b><span>Threat assessment in one click</span></a>
 </div></div>
-<a href="#tutkimus">Tutkimus</a><a href="#kenelle">Kenelle</a><a href="app.html#data">Oma ratadata</a>
+<a href="#tutkimus">Research</a><a href="#kenelle">Who it's for</a><a href="app.html#data">Your orbital data</a>
 </nav>
-<a class="wm" href="index.html">ratavahti</a>
-<button class="gt" data-open>Ota yhteyttä<span class="sq" aria-hidden="true">›</span></button>
+<a class="wm" href="index.html" aria-label="Samaris">samaris<span>.</span></a>
+<button class="gt" data-open>Get in touch<span class="sq" aria-hidden="true">›</span></button>
 </header>
 
 <main>
 <section class="hero">
 <div class="sky" aria-hidden="true"></div>
-<div class="stars" aria-hidden="true"></div>
+<div class="milky" aria-hidden="true"></div><div class="stars twinkle" aria-hidden="true"></div>
+
 <svg class="earth" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
 <defs>
 <radialGradient id="atm" cx="50%" cy="100%" r="75%"><stop offset=".84" stop-color="#ffb37a" stop-opacity="0"/><stop offset=".9" stop-color="#ff9a5c" stop-opacity=".28"/><stop offset=".935" stop-color="#9fb6d8" stop-opacity=".22"/><stop offset="1" stop-color="#9fb6d8" stop-opacity="0"/></radialGradient>
@@ -38,114 +39,112 @@
 <ellipse cx="800" cy="1380" rx="1380" ry="1080" fill="url(#land)"/>
 <ellipse cx="800" cy="1380" rx="1380" ry="1080" fill="none" stroke="#ffd2a8" stroke-opacity=".35" stroke-width="1.5"/>
 <g fill="#ffcf8a"><circle cx="610" cy="520" r="1.4" opacity=".7"/><circle cx="640" cy="530" r="1" opacity=".6"/><circle cx="930" cy="512" r="1.6" opacity=".7"/><circle cx="960" cy="540" r="1.1" opacity=".5"/><circle cx="1120" cy="560" r="1.3" opacity=".6"/><circle cx="470" cy="566" r="1.2" opacity=".5"/><circle cx="800" cy="506" r="1.8" opacity=".8"/><circle cx="820" cy="520" r="1" opacity=".6"/></g>
-<g class="sats"><circle cx="1010" cy="170" r="2.4" fill="#fff"/><circle cx="986" cy="176" r="2.4" fill="#ff5a1f"/><path d="M200 260 Q800 20 1400 260" fill="none" stroke="#fff" stroke-opacity=".12" stroke-dasharray="2 6"/></g>
+<g class="sats"><circle cx="1010" cy="170" r="2.4" fill="#fff"/><circle cx="986" cy="176" r="2.4" fill="#e8e8e8"/><path d="M200 260 Q800 20 1400 260" fill="none" stroke="#fff" stroke-opacity=".12" stroke-dasharray="2 6"/></g>
 </svg>
 <div class="grain" aria-hidden="true"></div>
-<h1>Tiedä, kuka seuraa<br>satelliittiasi</h1>
+<h1>Know who is following<br>your satellite</h1>
 </section>
 
 <section class="intro">
-<h2>Ratavahti-alusta</h2>
-<p>Rakennamme avaruustilannekuvaa, joka kertoo, mitä kohteet tekevät ja mitä ne aikovat. Pohjana on julkinen ratadata, ratamuutosten tunnistus ja läpinäkyvä pisteytys.</p>
+<h2>Samaris Platform</h2>
+<p>We build space domain awareness that tells you what objects do and what they intend. It runs on public orbital data, manoeuvre detection and transparent scoring.</p>
 </section>
 
-<section class="rows">
-<article class="row">
-<div class="txt"><a href="app.html#kartta"><h3>Vahti <span>›</span></h3></a><p>Jokainen kohde suhteessa omiin satelliitteihisi päivittäin: ratatasojen ero, korkeusero ja vuorokauden lähin etäisyys.</p></div>
-<div class="iso" aria-hidden="true"><div class="stage">
-<div class="pn back"><div class="ph"><b>Hälytykset</b><span>1.12.2026</span></div>
-<div class="li hot"><i></i><span>VIERAS-A → PI-2</span><em>varjostaa</em><b>10</b></div>
-<div class="li"><i></i><span>LINK-2 ohitus</span><em>3,8 km</em><b>2</b></div>
-<div class="li"><i></i><span>VIERAS-B</span><em>ohjailee</em><b>1</b></div></div>
-<div class="pn front"><div class="ph"><b>Lähestymiskartta</b><span>PI-2</span></div>
-<svg viewBox="0 0 300 130"><rect x="10" y="78" width="60" height="44" rx="4" fill="#ff5a1f" fill-opacity=".15"/><g fill="#8a8a8a"><circle cx="240" cy="30" r="3.5"/><circle cx="200" cy="52" r="3.5"/><circle cx="262" cy="70" r="3.5"/><circle cx="170" cy="24" r="3.5"/><circle cx="228" cy="96" r="3.5"/></g><polyline points="190,36 150,54 110,74 70,96 30,110" fill="none" stroke="#e5e5e5" stroke-width="1.4"/><g fill="#0f0f10" stroke="#e5e5e5"><rect x="146" y="50" width="7" height="7" transform="rotate(45 149.5 53.5)"/><rect x="106" y="70" width="7" height="7" transform="rotate(45 109.5 73.5)"/></g><circle cx="30" cy="110" r="7" fill="#ff5a1f"/></svg></div>
-</div></div>
-</article>
-<article class="row flip">
-<div class="txt"><a href="app.html#pari"><h3>Aikeet <span>›</span></h3></a><p>Pisteytys erottaa tahallisen lähestymisen satunnaisesta ohituksesta. Jokaisella pisteellä on perustelu.</p></div>
-<div class="iso" aria-hidden="true"><div class="stage">
-<div class="pn back"><div class="ph"><b>Aikajana</b><span>VIERAS-A → PI-2</span></div>
-<svg viewBox="0 0 300 110"><g stroke="#ff5a1f" stroke-opacity=".6" stroke-dasharray="3 3"><line x1="80" y1="6" x2="80" y2="104"/><line x1="110" y1="6" x2="110" y2="104"/><line x1="140" y1="6" x2="140" y2="104"/><line x1="170" y1="6" x2="170" y2="104"/><line x1="200" y1="6" x2="200" y2="104"/></g><polyline points="10,16 80,16 80,30 110,30 110,46 140,46 140,62 170,62 170,78 200,78 200,96 290,96" fill="none" stroke="#e5e5e5" stroke-width="1.6"/></svg></div>
-<div class="pn front"><div class="ph"><b>Aiepisteet</b><span>korkea riski</span></div>
-<div class="big">14<small>/ 18</small></div>
-<div class="bul"><i></i>samassa ratatasossa (0,01°)</div><div class="bul"><i></i>6 ratamuutosta 14 vrk:ssa</div><div class="bul"><i></i>lähin etäisyys 45 km</div></div>
-</div></div>
-</article>
-<article class="row">
-<div class="txt"><a href="app.html#pari"><h3>Raportti <span>›</span></h3></a><p>Uhka-arvio perusteluineen yhdellä painalluksella: tilannekuvaan, viranomaisille tai vakuuttajalle.</p></div>
-<div class="iso" aria-hidden="true"><div class="stage">
-<div class="pn back"><div class="ph"><b>Kohteet</b><span>14</span></div>
-<div class="li"><i></i><span>VIERAS-A</span><em>0,01°</em><b>45 km</b></div><div class="li"><i></i><span>ROMU-1</span><em>24,3°</em><b>5 900 km</b></div><div class="li"><i></i><span>VIERAS-B</span><em>37,9°</em><b>8 300 km</b></div></div>
-<div class="pn front"><div class="ph"><b>Uhka-arvio</b><span class="badge">KORKEA</span></div>
-<div class="ln w9"></div><div class="ln w7"></div><div class="ln w8"></div><div class="ln w5"></div><div class="ln w7"></div></div>
-</div></div>
-</article>
+<section class="live" id="esittely">
+<div class="ov">
+<svg id="orb" viewBox="0 0 600 420" role="img" aria-label="Animation: a foreign satellite matches its orbit to a protected satellite">
+<defs><radialGradient id="eg" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#3b4a5c"/><stop offset=".6" stop-color="#1f2731"/><stop offset="1" stop-color="#121519"/></radialGradient><radialGradient id="ea" cx="50%" cy="50%" r="50%"><stop offset=".78" stop-color="#9fb6d8" stop-opacity="0"/><stop offset=".9" stop-color="#9fb6d8" stop-opacity=".25"/><stop offset="1" stop-color="#9fb6d8" stop-opacity="0"/></radialGradient></defs>
+<g id="orbBack"></g>
+<circle cx="300" cy="210" r="92" fill="url(#ea)"/><circle cx="300" cy="210" r="74" fill="url(#eg)"/>
+<g id="orbFront"></g>
+</svg>
+<div class="scrub"><button id="pp" aria-label="Pause">❚❚</button><input id="dayr" type="range" min="0" max="60" step=".1" value="0" aria-label="Day"><span id="dlab2">Oct 1, 2026</span></div>
+</div>
+<div class="side2">
+<div class="tabs" role="tablist">
+<button role="tab" data-d="8" aria-selected="true"><b>Watch</b><span>Every object relative to your satellites, every day.</span></button>
+<button role="tab" data-d="28" aria-selected="false"><b>Intent</b><span>Manoeuvres and convergence are scored, with reasons.</span></button>
+<button role="tab" data-d="52" aria-selected="false"><b>Report</b><span>A threat assessment in one click when an object starts following.</span></button>
+</div>
+<div class="stats">
+<div class="st0" id="stt">No signs of intent</div>
+<dl>
+<div><dt>Orbital plane difference</dt><dd id="v1">6.0°</dd></div>
+<div><dt>Altitude difference</dt><dd id="v2">45 km</dd></div>
+<div><dt>Closest approach per day</dt><dd id="v3">3,300 km</dd></div>
+<div><dt>Intent score</dt><dd id="v4">0</dd></div>
+</dl>
+<div class="sbar"><s id="sb"></s></div>
+<p class="note">FOREIGN-A and PI-2, example scenario. The numbers come from the platform's analysis.</p>
+<a class="gt light" href="app.html">Open the platform<span class="sq" aria-hidden="true">›</span></a>
+</div>
+</div>
 </section>
 
-<section class="statement"><div class="grain" aria-hidden="true"></div><h2>Avaruustilannekuva, joka kertoo<br>myös aikeet</h2></section>
+<section class="statement"><div class="grain" aria-hidden="true"></div><h2>Space domain awareness<br>that also tells you the intent</h2></section>
 
 <section class="research" id="tutkimus">
-<h2>Tutkimus</h2>
-<p class="sub">Menetelmät ovat avoimia. Luvut ovat esimerkkiskenaariosta, jossa satelliitit ovat keksittyjä.</p>
+<h2>Research</h2>
+<p class="sub">Our methods are open. The numbers come from an example scenario with fictional satellites.</p>
 <div class="cards">
-<article class="rc"><h3>Ratamuutosten tunnistus</h3><p>Ratamuutos havaitaan, kun uusi ratatieto poikkeaa edellisen ennusteesta yli 8 km.</p><span class="lab">Havaitut ratamuutokset, 61 vrk</span>
-<div class="sc"><i class="o"></i><span>VIERAS-A</span><b>11</b><u><s style="width:100%"></s></u></div>
-<div class="sc"><i></i><span>VIERAS-B</span><b>3</b><u><s style="width:27%"></s></u></div>
+<article class="rc"><h3>Manoeuvre detection</h3><p>A manoeuvre is flagged when a new element set departs from the previous prediction by more than 8 km.</p><span class="lab">Detected manoeuvres, 61 days</span>
+<div class="sc"><i class="o"></i><span>FOREIGN-A</span><b>11</b><u><s style="width:100%"></s></u></div>
+<div class="sc"><i></i><span>FOREIGN-B</span><b>3</b><u><s style="width:27%"></s></u></div>
 <div class="sc"><i></i><span>LINK-1</span><b>0</b><u><s style="width:1%"></s></u></div>
-<a class="vm" href="app.html#kohteet">Näytä lisää</a></article>
-<article class="rc"><h3>Ratatasojen lähentyminen</h3><p>Kulma kohteen ja suojattavan satelliitin ratatasojen välillä. Mitä pienempi, sitä lähempänä samaa rataa.</p><span class="lab">Tasoero satelliittiin PI-2</span>
-<div class="sc"><i class="o"></i><span>VIERAS-A</span><b>0,01°</b><u><s style="width:99%"></s></u></div>
-<div class="sc"><i></i><span>ROMU-1</span><b>24,3°</b><u><s style="width:60%"></s></u></div>
-<div class="sc"><i></i><span>VIERAS-B</span><b>37,9°</b><u><s style="width:42%"></s></u></div>
-<a class="vm" href="app.html#kartta">Näytä lisää</a></article>
-<article class="rc"><h3>Pitkäkestoinen läheisyys</h3><p>Vuorokauden lähin etäisyys. Varjostaja pysyy lähellä päivästä toiseen, satunnainen ohittaja ei.</p><span class="lab">Lähin etäisyys satelliittiin PI-2</span>
-<div class="sc"><i class="o"></i><span>VIERAS-A</span><b>45 km</b><u><s style="width:98%"></s></u></div>
-<div class="sc"><i></i><span>LINK-4</span><b>3 000 km</b><u><s style="width:30%"></s></u></div>
-<div class="sc"><i></i><span>LINK-2</span><b>3 100 km</b><u><s style="width:28%"></s></u></div>
-<a class="vm" href="app.html#pari">Näytä lisää</a></article>
+<a class="vm" href="app.html#kohteet">View more</a></article>
+<article class="rc"><h3>Plane convergence</h3><p>The angle between the orbital planes of an object and the protected satellite. The smaller it is, the closer to the same orbit.</p><span class="lab">Plane difference to PI-2</span>
+<div class="sc"><i class="o"></i><span>FOREIGN-A</span><b>0.01°</b><u><s style="width:99%"></s></u></div>
+<div class="sc"><i></i><span>DEBRIS-1</span><b>24.3°</b><u><s style="width:60%"></s></u></div>
+<div class="sc"><i></i><span>FOREIGN-B</span><b>37.9°</b><u><s style="width:42%"></s></u></div>
+<a class="vm" href="app.html#kartta">View more</a></article>
+<article class="rc"><h3>Persistent proximity</h3><p>Closest approach per day. A shadower stays close day after day; a chance passer does not.</p><span class="lab">Closest approach to PI-2</span>
+<div class="sc"><i class="o"></i><span>FOREIGN-A</span><b>45 km</b><u><s style="width:98%"></s></u></div>
+<div class="sc"><i></i><span>LINK-4</span><b>3,000 km</b><u><s style="width:30%"></s></u></div>
+<div class="sc"><i></i><span>LINK-2</span><b>3,100 km</b><u><s style="width:28%"></s></u></div>
+<a class="vm" href="app.html#pari">View more</a></article>
 </div>
-<a class="gt light" href="app.html">Avaa alusta<span class="sq" aria-hidden="true">›</span></a>
+<a class="gt light" href="app.html">Open the platform<span class="sq" aria-hidden="true">›</span></a>
 </section>
 
 <section class="who" id="kenelle">
-<div><h3>Satelliittioperaattorit</h3><p>Pienet ja keskisuuret konstellaatiot, joilla ei ole omaa avaruustilannekuvatiimiä.</p></div>
-<div><h3>Puolustusvoimat ja viranomaiset</h3><p>Kansalliset satelliitit ja niiden ympäristö yhdessä näkymässä. Analyysi voidaan ajaa omassa ympäristössä.</p></div>
-<div><h3>Vakuutusyhtiöt</h3><p>Dokumentoitu historia kohteista, jotka ovat ohjailleet vakuutetun satelliitin lähellä.</p></div>
-<div><h3>Pilotti</h3><p>30 päivää, yksi konstellaatio: seuranta, hälytykset, 90 päivän historia-ajo ja loppuraportti.</p></div>
+<div><h3>Satellite operators</h3><p>Small and mid-sized constellations without their own space domain awareness team.</p></div>
+<div><h3>Defence forces and agencies</h3><p>National satellites and their surroundings in one view. The analysis can run in your own environment.</p></div>
+<div><h3>Insurers</h3><p>A documented history of objects that have manoeuvred near an insured satellite.</p></div>
+<div><h3>Pilot</h3><p>30 days, one constellation: tracking, alerts, a 90-day historical run and a final report.</p></div>
 </section>
 
-<section class="spot"><h2>Avaruus tarvitsee valvojia<br>enemmän kuin koskaan</h2><button class="gt light" data-open>Pyydä pilotti<span class="sq" aria-hidden="true">›</span></button></section>
+<section class="spot"><h2>Space needs watchers<br>more than ever</h2><button class="gt light" data-open>Request a pilot<span class="sq" aria-hidden="true">›</span></button></section>
 </main>
 
 <footer class="foot2">
 <div class="fc">
-<div class="fb"><a class="wm" href="index.html">ratavahti</a><div class="soc"><a href="https://www.linkedin.com/in/shuceybhussein" aria-label="LinkedIn">in</a><a href="https://github.com/Husseis1" aria-label="GitHub">gh</a></div></div>
-<div><h4>Alusta</h4><a href="app.html#kartta">Vahti</a><a href="app.html#pari">Aikeet</a><a href="app.html#pari">Raportti</a><h4 class="mt">Data</h4><a href="app.html#data">Oma ratadata</a><a href="app.html#kohteet">Kohteet</a></div>
-<div><h4>Asiakkaille</h4><a href="#kenelle">Operaattorit</a><a href="#kenelle">Viranomaiset</a><a href="#kenelle">Vakuutusyhtiöt</a><h4 class="mt">Pilotti</h4><button class="fl" data-open>Pyydä pilotti</button></div>
-<div><h4>Tutkimus</h4><a href="#tutkimus">Menetelmät</a><a href="#tutkimus">Pisteytys</a><h4 class="mt">Yhteys</h4><a href="https://www.linkedin.com/in/shuceybhussein">LinkedIn</a><button class="fl" data-open>Ota yhteyttä</button></div>
+<div class="fb"><a class="wm" href="index.html" aria-label="Samaris">samaris<span>.</span></a><div class="soc"><a href="https://www.linkedin.com/in/shuceybhussein" aria-label="LinkedIn">in</a><a href="https://github.com/Husseis1" aria-label="GitHub">gh</a></div></div>
+<div><h4>Platform</h4><a href="app.html#kartta">Watch</a><a href="app.html#pari">Intent</a><a href="app.html#pari">Report</a><h4 class="mt">Data</h4><a href="app.html#data">Your orbital data</a><a href="app.html#kohteet">Objects</a></div>
+<div><h4>Customers</h4><a href="#kenelle">Operators</a><a href="#kenelle">Agencies</a><a href="#kenelle">Insurers</a><h4 class="mt">Pilot</h4><button class="fl" data-open>Request a pilot</button></div>
+<div><h4>Research</h4><a href="#tutkimus">Methods</a><a href="#tutkimus">Scoring</a><h4 class="mt">Contact</h4><a href="https://www.linkedin.com/in/shuceybhussein">LinkedIn</a><button class="fl" data-open>Get in touch</button></div>
 </div>
-<div class="fbar"><span>© 2026 Ratavahti · prototyyppi</span><span>Esimerkkiskenaarion satelliitit, nimet ja tapahtumat ovat keksittyjä.</span></div>
-<div class="giant" aria-hidden="true">ratavahti</div>
+<div class="fbar"><span>© 2026 Samaris · prototype</span><span>Satellites, names and events in the example scenario are fictional.</span></div>
+<div class="giant" aria-hidden="true">samaris</div>
 </footer>
 
 <div class="modal" id="modal" hidden><div class="mbox" role="dialog" aria-modal="true" aria-labelledby="mt">
-<button class="mx" id="mclose" aria-label="Sulje">×</button>
+<button class="mx" id="mclose" aria-label="Close">×</button>
 <div class="mprog"><i></i><i></i><i></i></div>
 <form id="mform" novalidate>
-<fieldset data-step="0"><h3 id="mt">Kerro itsestäsi</h3>
-<label>Nimi<input name="nimi" required autocomplete="name"></label>
-<label>Organisaatio<input name="org" required autocomplete="organization"></label>
-<label>Sähköposti<input name="email" type="email" required autocomplete="email"></label></fieldset>
-<fieldset data-step="1" hidden><h3>Mitä haluat suojata?</h3>
-<label>Satelliitit tai NORAD-numerot<input name="kohteet" placeholder="esim. 3 tutkasatelliittia, 560 km"></label>
-<label>Mitä haluat tietää?<textarea name="tarve" rows="4"></textarea></label></fieldset>
-<fieldset data-step="2" hidden><h3>Mistä kuulit meistä?</h3>
+<fieldset data-step="0"><h3 id="mt">Tell us about you</h3>
+<label>Name<input name="nimi" required autocomplete="name"></label>
+<label>Organisation<input name="org" required autocomplete="organization"></label>
+<label>Email<input name="email" type="email" required autocomplete="email"></label></fieldset>
+<fieldset data-step="1" hidden><h3>What do you want to protect?</h3>
+<label>Satellites or NORAD IDs<input name="kohteet" placeholder="e.g. 3 SAR satellites, 560 km"></label>
+<label>What do you want to know?<textarea name="tarve" rows="4"></textarea></label></fieldset>
+<fieldset data-step="2" hidden><h3>How did you hear about us?</h3>
 <div class="radios">
-<label><input type="radio" name="lahde" value="LinkedIn">LinkedIn</label><label><input type="radio" name="lahde" value="Tapahtuma">Tapahtuma</label><label><input type="radio" name="lahde" value="Suositus">Suositus</label><label><input type="radio" name="lahde" value="Muu">Muu</label>
+<label><input type="radio" name="lahde" value="LinkedIn">LinkedIn</label><label><input type="radio" name="lahde" value="Event">Event</label><label><input type="radio" name="lahde" value="Referral">Referral</label><label><input type="radio" name="lahde" value="Other">Other</label>
 </div></fieldset>
-<div class="mdone" hidden><h3>Viesti on valmis</h3><p>Prototyypissä lomake ei lähetä mitään. Kopioi viesti ja lähetä se LinkedInissä.</p><pre id="mmsg"></pre><div class="mrow"><button type="button" class="gt light" id="mcopy">Kopioi viesti</button><a class="gt" href="https://www.linkedin.com/in/shuceybhussein">Avaa LinkedIn</a></div><p class="small" id="mcm"></p></div>
+<div class="mdone" hidden><h3>Your message is ready</h3><p>This prototype form does not send anything. Copy the message and send it on LinkedIn.</p><pre id="mmsg"></pre><div class="mrow"><button type="button" class="gt light" id="mcopy">Copy message</button><a class="gt" href="https://www.linkedin.com/in/shuceybhussein">Open LinkedIn</a></div><p class="small" id="mcm"></p></div>
 <p class="merr" id="merr" aria-live="polite"></p>
-<div class="mnav"><button type="button" class="gt" id="mback">Takaisin</button><button type="submit" class="gt light" id="mnext">Seuraava</button></div>
+<div class="mnav"><button type="button" class="gt" id="mback">Back</button><button type="submit" class="gt light" id="mnext">Next</button></div>
 </form>
 </div></div>
 

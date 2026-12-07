@@ -1,6 +1,8 @@
-# Ratavahti
+# Samaris
 
-Ratavahti tunnistaa, kun vieras satelliitti alkaa sovittaa ratansa toisen satelliitin kanssa. Se lukee ratadatan (TLE), havaitsee ratamuutokset ja pisteyttää jokaisen kohteen suhteessa suojattaviin satelliitteihin. Jokaisen hälytyksen mukana tulevat selkokieliset perustelut.
+Samaris tunnistaa, kun vieras satelliitti alkaa sovittaa ratansa toisen satelliitin kanssa. Se lukee ratadatan (TLE), havaitsee ratamuutokset ja pisteyttää jokaisen kohteen suhteessa suojattaviin satelliitteihin. Jokaisen hälytyksen mukana tulevat selkokieliset perustelut.
+
+Nimi yhdistää arabian sanan *samāʾ* (taivas) ja sanan *iris* (silmän värikalvo): taivaan silmä.
 
 Repossa on kaksi sivua:
 

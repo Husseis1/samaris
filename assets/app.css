@@ -53,3 +53,4 @@ tr[data-o]{cursor:pointer}tr[data-o]:hover td{background:var(--soft)}
 .prog{height:4px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:18px}.prog i{display:block;height:100%;width:0;background:var(--hot);transition:width .2s}
 @keyframes pulse{from{r:7;opacity:1}to{r:22;opacity:0}}.pulse{animation:pulse 1.6s ease-out infinite}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+.wm2{font-family:Outfit,Inter,sans-serif;font-weight:700;font-size:21px;letter-spacing:-.01em}
