@@ -1,5 +1,5 @@
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0a0a);--ink:light-dark(#0a0a0a,#fafafa);--mut:light-dark(#737373,#a3a3a3);--line:light-dark(#e4e4e7,#27272a);--soft:light-dark(#fafafa,#060606);--card:light-dark(#ffffff,#0f0f10);--hot:#ff5a1f;--cable:light-dark(#d6336c,#ff6b9a);--warn:light-dark(#9a7400,#ffd24a);--sea:light-dark(#f0f4f5,#0f181b);--land:light-dark(#e7e3d7,#1d2326);--coast:light-dark(#c8c1ab,#363e41)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,Geist,system-ui,sans-serif;letter-spacing:-.011em;overflow-x:clip;-webkit-font-smoothing:antialiased}
