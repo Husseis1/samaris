@@ -1,0 +1,24 @@
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0b0c);--ink:light-dark(#0b0b0c,#f4f4f2);--mut:light-dark(#66666b,#9b9ba0);--line:light-dark(#ebebeb,#242427);--soft:light-dark(#f6f6f4,#141416);--card:light-dark(#ffffff,#111113);--hot:#ff5a1f;--cable:light-dark(#d6336c,#ff6b9a);--warn:light-dark(#9a7400,#ffd24a);--sea:light-dark(#f0f4f5,#0f181b);--land:light-dark(#e7e3d7,#1d2326);--coast:light-dark(#c8c1ab,#363e41)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-weight:500;letter-spacing:-.03em;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,5vw,96px) max(5vw,16px)}
+.small{font-size:13px;color:var(--mut)}
+button,select,input,textarea{font:inherit;font-size:16px;color:inherit}
+button,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;text-decoration:none;font-weight:500}
+.btn.pri,button.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:24px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:19px;letter-spacing:-.02em;text-decoration:none}
+.logo svg{width:26px;height:26px}
+.nav nav{display:flex;gap:22px;flex-wrap:wrap;margin-left:auto;font-size:15px}
+.nav nav a{text-decoration:none;color:var(--mut)}.nav nav a:hover{color:var(--ink)}
+.foot{border-top:1px solid var(--line);padding:32px max(5vw,16px);font-size:14px;color:var(--mut)}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+@media(max-width:600px){.nav nav{margin-left:0;width:100%;gap:16px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
