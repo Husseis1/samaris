@@ -1,4 +1,5 @@
 {
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelector('.earth')?.pauseAnimations();
 const nav=document.getElementById('nav'),solid=()=>nav.classList.toggle('solid',scrollY>20);addEventListener('scroll',solid,{passive:true});solid();
 
 

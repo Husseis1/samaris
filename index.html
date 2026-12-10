@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Samaris – know who is following your satellite</title>
+<title>Samaris</title>
 <meta name="claude:search" content="Samaris is the landing page of a satellite watch service in a dark, photographic style. The hero shows a night sky over the edge of the Earth, an animation shows a foreign satellite matching its orbit to another, research cards have score bars and a large wordmark closes the page. It links to the platform and a contact form.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
@@ -19,7 +19,7 @@
 <a href="app.html#pari"><b>Intent</b><span>Shadowing detection and scoring</span></a>
 <a href="app.html#pari"><b>Report</b><span>Threat assessment in one click</span></a>
 </div></div>
-<a href="#tutkimus">Research</a><a href="#kenelle">Who it's for</a><a href="app.html#data">Your orbital data</a>
+<a href="#tutkimus">Research</a><a href="#kenelle">Who it's for</a><a href="#meista">About us</a><a href="app.html#data">Your orbital data</a>
 </nav>
 <a class="wm" href="index.html" aria-label="Samaris">samaris<span>.</span></a>
 <button class="gt" data-open>Get in touch<span class="sq" aria-hidden="true">›</span></button>
@@ -28,17 +28,20 @@
 <main>
 <section class="hero">
 <div class="sky" aria-hidden="true"></div>
-<div class="milky" aria-hidden="true"></div><div class="stars twinkle" aria-hidden="true"></div>
+<div class="milky" aria-hidden="true"></div><div class="stars twinkle" aria-hidden="true"></div><div class="stars2" aria-hidden="true"></div>
 
 <svg class="earth" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
 <defs>
-<radialGradient id="atm" cx="50%" cy="100%" r="75%"><stop offset=".84" stop-color="#ffb37a" stop-opacity="0"/><stop offset=".9" stop-color="#ff9a5c" stop-opacity=".28"/><stop offset=".935" stop-color="#9fb6d8" stop-opacity=".22"/><stop offset="1" stop-color="#9fb6d8" stop-opacity="0"/></radialGradient>
+<radialGradient id="atm" cx="50%" cy="100%" r="75%"><stop offset=".84" stop-color="#ffb37a" stop-opacity="0"/><stop offset=".89" stop-color="#ff8a4a" stop-opacity=".55"/><stop offset=".92" stop-color="#e0603a" stop-opacity=".35"/><stop offset=".95" stop-color="#5a3050" stop-opacity=".18"/><stop offset="1" stop-color="#2a1a30" stop-opacity="0"/></radialGradient>
+<filter id="rimblur" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="7"/></filter>
 <radialGradient id="land" cx="50%" cy="0%" r="90%"><stop offset="0" stop-color="#3a3433"/><stop offset=".25" stop-color="#211e1f"/><stop offset="1" stop-color="#141414"/></radialGradient>
 </defs>
-<ellipse cx="800" cy="1380" rx="1500" ry="1140" fill="url(#atm)"/>
+<ellipse class="glow" cx="800" cy="1380" rx="1500" ry="1140" fill="url(#atm)"/>
+<ellipse class="glow" cx="800" cy="1380" rx="1386" ry="1086" fill="none" stroke="#ff9a5c" stroke-opacity=".45" stroke-width="12" filter="url(#rimblur)"/>
 <ellipse cx="800" cy="1380" rx="1380" ry="1080" fill="url(#land)"/>
-<ellipse cx="800" cy="1380" rx="1380" ry="1080" fill="none" stroke="#ffd2a8" stroke-opacity=".35" stroke-width="1.5"/>
-<g fill="#ffcf8a"><circle cx="610" cy="520" r="1.4" opacity=".7"/><circle cx="640" cy="530" r="1" opacity=".6"/><circle cx="930" cy="512" r="1.6" opacity=".7"/><circle cx="960" cy="540" r="1.1" opacity=".5"/><circle cx="1120" cy="560" r="1.3" opacity=".6"/><circle cx="470" cy="566" r="1.2" opacity=".5"/><circle cx="800" cy="506" r="1.8" opacity=".8"/><circle cx="820" cy="520" r="1" opacity=".6"/></g>
+<ellipse cx="800" cy="1380" rx="1380" ry="1080" fill="none" stroke="#ffd2a8" stroke-opacity=".6" stroke-width="1.5"/>
+<ellipse cx="800" cy="1380" rx="1381" ry="1081" fill="none" stroke="#fff3e0" stroke-opacity=".85" stroke-width=".6"/>
+<g class="city" fill="#ffcf8a"><circle cx="610" cy="520" r="1.4" opacity=".7"/><circle cx="640" cy="530" r="1" opacity=".6"/><circle cx="930" cy="512" r="1.6" opacity=".7"/><circle cx="960" cy="540" r="1.1" opacity=".5"/><circle cx="1120" cy="560" r="1.3" opacity=".6"/><circle cx="470" cy="566" r="1.2" opacity=".5"/><circle cx="800" cy="506" r="1.8" opacity=".8"/><circle cx="820" cy="520" r="1" opacity=".6"/></g>
 </svg>
 <div class="grain" aria-hidden="true"></div>
 <h1>Know who is following<br>your satellite</h1>
@@ -112,17 +115,27 @@
 <div><h3>Pilot</h3><p>30 days, one constellation: tracking, alerts, a 90-day historical run and a final report.</p></div>
 </section>
 
+<section class="about" id="meista">
+<div class="abh"><h2>About us</h2><p>Samaris is an early-stage company building space domain awareness that explains what objects in orbit are doing and why. We started with one question every operator should be able to answer: is anyone following my satellite?</p></div>
+<div class="abg">
+<div><h3>Mission</h3><p>Make it obvious when an object starts behaving with intent, early enough to act on it.</p></div>
+<div><h3>Open methods</h3><p>Public orbital data, documented manoeuvre detection and a score you can trace back to its reasons.</p></div>
+<div><h3>Your data stays yours</h3><p>The analysis runs in your browser or in your own environment, so nothing has to leave your hands.</p></div>
+</div>
+<div class="abf"><div class="soc"><a href="https://www.linkedin.com/in/shuceybhussein">LinkedIn</a><a href="https://github.com/Husseis1">GitHub</a></div></div>
+</section>
+
 <section class="spot"><h2>Space needs watchers<br>more than ever</h2><button class="gt light" data-open>Request a pilot<span class="sq" aria-hidden="true">›</span></button></section>
 </main>
 
 <footer class="foot2">
 <div class="fc">
-<div class="fb"><a class="wm" href="index.html" aria-label="Samaris">samaris<span>.</span></a><div class="soc"><a href="https://www.linkedin.com/in/shuceybhussein" aria-label="LinkedIn">in</a><a href="https://github.com/Husseis1" aria-label="GitHub">gh</a></div></div>
+<div class="fb"><a class="wm" href="index.html" aria-label="Samaris">samaris<span>.</span></a><div class="soc"><a href="https://www.linkedin.com/in/shuceybhussein">LinkedIn</a><a href="https://github.com/Husseis1">GitHub</a></div></div>
 <div><h4>Platform</h4><a href="app.html#kartta">Watch</a><a href="app.html#pari">Intent</a><a href="app.html#pari">Report</a><h4 class="mt">Data</h4><a href="app.html#data">Your orbital data</a><a href="app.html#kohteet">Objects</a></div>
 <div><h4>Customers</h4><a href="#kenelle">Operators</a><a href="#kenelle">Agencies</a><a href="#kenelle">Insurers</a><h4 class="mt">Pilot</h4><button class="fl" data-open>Request a pilot</button></div>
-<div><h4>Research</h4><a href="#tutkimus">Methods</a><a href="#tutkimus">Scoring</a><h4 class="mt">Contact</h4><a href="https://www.linkedin.com/in/shuceybhussein">LinkedIn</a><button class="fl" data-open>Get in touch</button></div>
+<div><h4>Research</h4><a href="#tutkimus">Methods</a><a href="#tutkimus">Scoring</a><h4 class="mt">Company</h4><a href="#meista">About us</a><h4 class="mt">Contact</h4><a href="https://www.linkedin.com/in/shuceybhussein">LinkedIn</a><a href="https://github.com/Husseis1">GitHub</a></div>
 </div>
-<div class="fbar"><span>© 2026 Samaris · prototype</span><span>Satellites, names and events in the example scenario are fictional.</span></div>
+<div class="fbar"><span>© 2026 Samaris</span><span>Satellites, names and events in the example scenario are fictional.</span></div>
 <div class="giant" aria-hidden="true">samaris</div>
 </footer>
 
@@ -141,7 +154,7 @@
 <div class="radios">
 <label><input type="radio" name="lahde" value="LinkedIn">LinkedIn</label><label><input type="radio" name="lahde" value="Event">Event</label><label><input type="radio" name="lahde" value="Referral">Referral</label><label><input type="radio" name="lahde" value="Other">Other</label>
 </div></fieldset>
-<div class="mdone" hidden><h3>Your message is ready</h3><p>This prototype form does not send anything. Copy the message and send it on LinkedIn.</p><pre id="mmsg"></pre><div class="mrow"><button type="button" class="gt light" id="mcopy">Copy message</button><a class="gt" href="https://www.linkedin.com/in/shuceybhussein">Open LinkedIn</a></div><p class="small" id="mcm"></p></div>
+<div class="mdone" hidden><h3>Your message is ready</h3><p>This form does not send anything. Copy the message and send it on LinkedIn.</p><pre id="mmsg"></pre><div class="mrow"><button type="button" class="gt light" id="mcopy">Copy message</button><a class="gt" href="https://www.linkedin.com/in/shuceybhussein">Open LinkedIn</a></div><p class="small" id="mcm"></p></div>
 <p class="merr" id="merr" aria-live="polite"></p>
 <div class="mnav"><button type="button" class="gt" id="mback">Back</button><button type="submit" class="gt light" id="mnext">Next</button></div>
 </form>
